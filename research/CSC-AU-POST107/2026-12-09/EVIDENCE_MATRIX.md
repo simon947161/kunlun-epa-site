@@ -1,48 +1,27 @@
-# 证据矩阵
-检索日2026-12-09。来源完整网址及定位见[SOURCES.md](SOURCES.md)。
+# Post 107 证据矩阵｜2026-12-09
 
-标签：Verified=原文直接支持且在所述口径成立，不等于无误差；High Probability=多项证据支持的系统推论；Plausible=条件机会；Experimental=待测试办法；Speculative=不进入事实结论。条件模型结果记为MODEL，政策目标记为TARGET；原文问题记为CONFLICT，未采纳为EXCLUDED。
+|投稿问题|主张及数值|年份、单位、范围|来源、日期定位|状态|
+|---|---|---|---|---|
+|1–3、8|PV 56.581、风 40.141、全国 286.820 TWh；19.7%、14.0%；十年发电年均 +24.8%/+13.0%；NSW/QLD 占大型 PV 41.4%/32.1%|2025 CY，全国含屋顶离网|[AES 2026-09-25，表14及 pp.35–36](https://www.energy.gov.au/sites/default/files/Australian_Energy_Statistics_2026_Energy_Update_Report.pdf)|官方统计估计。表14可再生占39.6%，正文将12.4%同比增长误写为份额百分点，采用表格|
+|2|总供应5,871.7 PJ；PV 192.1、太阳热水25.6、风128.0 PJ；3.27%、含热水3.71%、风2.18%|2024–25 FY，国内一次能源供应|[AES 表4、5](https://www.energy.gov.au/sites/default/files/Australian_Energy_Statistics_2026_Energy_Update_Report.pdf) · [表 A 能源流图](https://www.energy.gov.au/sites/default/files/2026-09/Australian%20Energy%20Flows%202024-25.pdf)，2026-09-25|官方统计及计算|
+|1、3|太阳5.881→41.068 GW，风4.683→16.348 GW|2016–2025 年末，全国装机|[IRENA 2026年3月 pp.14–15、21–24](https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_Capacity_Statistics_2026.pdf)|统计估计；10个年末观测9个间隔|
+|3、全球|各国TWh、人均、发电份额、十年倍数、TES份额见对照表|2015/2025 CY、全国/全球|[Ember 2026-12-01 CSV](https://ember-energy.org/data/yearly-electricity-data/) · [UN WPP 2024](https://population.un.org/wpp) · [EI 2026 pp.23、74](https://www.energyinst.org/statistical-review/resources-and-data-downloads)|原表抽取及复算，TES 使用同版 EI 分子分母|
+|4、10|2035 风43、大型光伏41、屋顶62 GW；全国可再生84%，主要电网88%|2035 全国模型|[DCCEEW 2026-11 表13–14](https://www.dcceew.gov.au/sites/default/files/documents/australias-emissions-projections-2026.pdf#page=46)|按期模型；2036线性插值为研究衍生|
+|4、9–10|2030大型风光61 GW需求，管线等50.9 GW；受限情景约75%|NEM，2030模型|[AEMO ISP 2026-06-25 表6、p.123](https://www.aemo.com.au/-/media/files/major-publications/isp/2026/2026-integrated-system-plan-isp.pdf)|情景和管线；非已投运量|
+|5|ACCIONA/Ark、Neoen、ACEN、TagEnergy/Ingka、AGL；CleanCo 购电|项目案例，容量 AC/DC 和建设日期见正文|[ACCIONA](https://www.acciona.com.au/projects/macintyre-wind-precinct?_adin=11734293023) · [Neoen 2025-10-24](https://australia.neoen.com/en/news/2025/neoen-inaugurates-its-412-mw-goyder-south-wind-farm-the-largest-in-south-australia/) · [ACEN](https://www.acenrenewables.com/project/stubbo-solar/) · [Golden Plains](https://goldenplainswindfarm.com.au/about-golden-plains-wind-farm/) · [AGL](https://www.agl.com.au/about-agl/operations/hallett-wind-farms)|项目方资料，动态页12-09读取；无集团排名|
+|6|CIS 40 GW 目标；第9轮17个项目、5.4 GW 发电、1.6 GW/6.5 GWh 配套电池|计划至2030；2026-12-02入选|[CIS](https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme) · [第9轮](https://www.dcceew.gov.au/energy/renewable/capacity-investment-scheme/closed-cis-tenders)|目标/招标；合同及投运另核|
+|6–7|中型PV >100 kW 至1 MW扩围；家庭电池折扣；三小时Solar Sharer；社区电池计划400台|2026；Solar Sharer限指定市场和智能表|[CER 11月](https://cer.gov.au/news-and-media/news/2026/november/mid-scale-applications-are-open-rec-registry) · [电池 06-09](https://www.dcceew.gov.au/energy/programs/cheaper-home-batteries) · [AER 05-26](https://www.aer.gov.au/documents/aer-solar-sharer-offer-fact-sheet-dmo-8-final-determination) · [社区 10-12](https://www.dcceew.gov.au/energy/renewable/community-batteries)|项目条件与政策，节省需看用量|
+|7|2026年前三季度屋顶新增2.8 GW，安装获批家庭电池10.3 GWh|全国，CER 计划统计|[CER Q3 2026](https://cer.gov.au/markets/reports-and-data/quarterly-carbon-market-reports/quarterly-carbon-market-report-september-quarter-2026)|监管记录；非全年或总存量|
+|8|中西北部太阳资源、南部风资源|长期地理背景|[GA 太阳，2015](https://www.ga.gov.au/scientific-topics/energy/resources/other-renewable-energy-resources/solar-energy) · [风，2014](https://www.ga.gov.au/scientific-topics/energy/resources/other-renewable-energy-resources/wind-energy)|背景；项目需测量和并网审查|
+|9–10|44.3%季度可再生；80.4%半小时风光等可再生加储能峰值；数据中心22项10.1 GW申请、2035–36约34 TWh|NEM，2026 Q3和规划|[AEMO QED 2026-10-23](https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q3-2026.pdf) · [AEMO TPSS 12月](https://www.aemo.com.au/-/media/files/major-publications/tpss/2026/2026-transition-plan-for-system-security.pdf#page=171)|实绩、管线、模型；各自独立|
+|10|风光配储为成本模型主要组合；新版咨询|澳洲新建成本至2050|[CSIRO 2026-07-15](https://www.csiro.au/en/news/all/news/2026/july/gencost-2025-26) · [12月8日](https://www.csiro.au/en/news/All/News/2026/December/New-GenCost-report-finds-Australias-lowest-cost-2050-electricity-system)|成本模型，分别为终稿与草案|
+|全球作用|净出口超过一次能源产量三分之二；2035全经济减排48%基线／62–70%目标|2024–25 FY；2035相对2005|[AES p.26](https://www.energy.gov.au/sites/default/files/Australian_Energy_Statistics_2026_Energy_Update_Report.pdf) · [DCCEEW 2026-11](https://www.dcceew.gov.au/sites/default/files/documents/australias-emissions-projections-2026.pdf)|历史估计、情景、目标|
+|全球作用|太平洋A$125m；关键矿产合规加工10%税抵|2024-11-16宣布；2027-07起|[DFAT](https://ministers.dfat.gov.au/minister/pat-conroy/media-release/125-million-support-pacifics-renewable-energy-transition) · [DISR](https://www.industry.gov.au/mining-oil-and-gas/minerals/critical-minerals/critical-minerals-production-tax-incentive)|政策承诺；成果和竞争力未证实|
 
-|ID|主张/数值|时间与地域/单位|证据与定位|判断|使用边界|
-|---|---|---|---|---|---|
-|E01|全国可再生39.6%|2025 CY，全澳发电|S01正文|Verified|含离网，不是总能源|
-|E02|主要电网42.0%|2025 CY，五大电网发电|S01正文|Verified|不同于NEM和全国|
-|E03|太阳能19.7%，风14.0%|2025 CY，全澳发电|S01正文|Verified|33.7%为简单相加|
-|E04|可再生能源消费10.1%|2024–25 FY，全能源|S03正文|Verified|不能与CY电力直接做趋势差|
-|E05|太阳能5,881→41,068 MW|2016→2025，全澳年末|S05印刷p24|Verified|Solar energy含PV/CSP|
-|E06|风4,683→16,348 MW|同上|S05印刷p15|Verified|总风能，非仅NEM|
-|E07|装机倍数6.98/3.49|2016→2025|E05/E06计算|Derived|10观测9间隔|
-|E08|装机CAGR24.1%/14.9%|同上|CALCULATIONS.json|Derived|不外推为未来增长|
-|E09|全球太阳能2,391.584 GW，风1,291.368 GW|2025年末|S05印刷pp14、21|Verified|容量非发电|
-|E10|澳洲世界装机份额1.72%/1.27%|2025年末|E05/E06/E09计算|Derived|不表示人均排名|
-|E11|各国比较表|2016与2025年末|S05印刷pp14–15、21–24|Verified|统一版本，欧盟不可重复相加|
-|E12|小型PV新增2.8 GW|2025 CY，全澳SRES|S11正文|Verified-search|后续证书申报可修订|
-|E13|小型PV新增2.8 GW|2026 Q1–Q3，YTD|S12 Highlights|Verified-search|不是2026全年|
-|E14|NEM季度可再生44.3%|2026 Q3，发电|S07印刷p25及脚注17|Verified|剔除储能重复发电|
-|E15|80.4%峰值贡献|2026-09-19，NEM半小时|S07印刷p40|Verified|可再生+储能，不是全年份额|
-|E16|WEM风14.3%、DPV17.0%、气39.8%|2026 Q3|S07 Table8印刷p66|Verified|非WA全州/全能源|
-|E17|最低负荷安全问题及管理框架|NEM运行|S22正文|Verified-search|不等于所有屋顶PV必然不安全|
-|E18|2030主要电网82%|澳洲on-grid|S08/S20|TARGET|未宣称必然达成|
-|E19|CIS40 GW=26+14|2030新增容量目标|S08 Scope and size|TARGET|储能GW不等于GWh|
-|E20|LRET33 TWh，RPP16.67%|2026/至2030|S09|Verified|证书义务非实际电力份额|
-|E21|风光+储能的净零成本路径|GenCost 2025–26|S13发布说明|Verified-institutional finding|未复跑，非个人电费/回报承诺|
-|E22|升温1.51±0.23°C|1910–2023澳洲|S14 Temperature|Verified|历史2024报告，不是全球巴黎阈值|
-|E23|太阳能/南部风资源优势|大陆长期地理|S15/S16|Verified-background|旧资源页不证明当前项目/政策|
-|E24|风光气候风险不消灭其减排作用|全球评估|S17摘要|Verified-search limited|全文读取失败，无精细归因|
-|E25|土地/野生动物/生命周期影响|技术一般影响|S18摘要|Verified-search limited|不当成某个场址调查|
-|E26|全球2031可再生近45%，风光>28%|全球发电|S19执行摘要|MODEL|不是2036或澳洲预测|
-|E27|2035全国风43、大型PV41、屋顶62 GW|全国模型|S20 Table13印刷p46|MODEL|非IRENA历史/年末实测|
-|E28|2035主要电网88%，全国84%|发电份额|S20 Table14|MODEL|按期项目交付是模型假设|
-|E29|2036风44、大型PV41.2、屋顶64.8 GW|全国线性插值|E27与2040节点计算|Derived-model|不是官方2036预测|
-|E30|2036主要电网88.4%，全国84.6%|同上|Table14节点插值|Derived-model|无逐小时可靠性含义|
-|E31|受限交付2030 NEM75%|NEM规划压力情景|S06印刷p123|MODEL|不与全国基线组成置信区间|
-|E32|2030NEM大型风光缺口10.1 GW，其中风8.9|ISP输入时点|S06 Table6印刷p79|MODEL/pipeline|不是2026-12已建缺口实测|
-|E33|2035全经济减排48% vs目标62–70%|相对2005|S20执行摘要|MODEL/TARGET|电网转型不等于全经济达标|
-|E34|需约9.5 GW/年新增并网|CCA2026建议|S21 FAQ|Institutional assessment|建议速度非已交付量|
-|E35|系统整合成为重要瓶颈|澳洲|E14–21/E31–34|High Probability|不是“无需继续建设风光”|
-|E36|工业绿电/公平社区应用机会|潜在战略|资源+政策+运行综合|Plausible|未证明盈利，未授权执行|
+## 前轮统计差异
 
-## 冲突、定义差异与处理
+来源编号见 [SOURCES.md](SOURCES.md)。本轮报告优先采用 AES 修订报告表14，国际电力与 TES 各用独立同版体系。
+
 |编号|发现|处理|影响|
 |---|---|---|---|
 |C01|S01全国39.6%，on-grid42.0%；S23行业42.7%|前两项明确不同边界；行业值另列，不假设全部差异已解释|主结论采用AES全国39.6%；不得写“各来源都证实43%全国”|
@@ -55,5 +34,5 @@
 |C08|S07峰值含储能，季度发电份额剔除储能重复计量|分别标注|80.4%不能代替44.3%|
 |C09|IEA容量PV可用DC；其他机构口径不同|不跨机构拼容量序列|全球展望采用发电份额及独立解释|
 
-## 剩余证据限制
-已完成本次可公开检索证据的交叉核验与冲突标记；没有把未解决矛盾说成“全部消除”。未恢复原始CSC任务书、未审计机构原始工作簿和逐小时模型。IPCC搜索摘要是支持一般背景的次级读取方式，不作为定量预测支柱。未形成国家人均排名、具体电站可研、生命周期精细排放量或现金流结论。
+
+本轮另发现 EI 与 Ember 的印度太阳能发电量明显不同，具体差额未拆解。BOM 的当期气候监测不能用于归因某电站发电变化。公司资产排名、同口径六国储能和电网指标及政策项目的实际效果仍待核。
