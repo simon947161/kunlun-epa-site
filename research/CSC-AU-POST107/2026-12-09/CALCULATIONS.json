@@ -1,0 +1,63 @@
+{
+  "task": "CSC-AU-POST107",
+  "as_of": "2026-12-09 Australia/Sydney",
+  "history": {
+    "source": "S05",
+    "observations": 10,
+    "growth_intervals": 9,
+    "formula": "(end/start)^(1/9)-1",
+    "solar_multiple": 6.983166128209488,
+    "wind_multiple": 3.490924620969464,
+    "solar_cagr": 0.2410337636508728,
+    "wind_cagr": 0.14901770057084085
+  },
+  "global_capacity_share_percent": {
+    "solar": 1.717188273545901,
+    "wind": 1.2659443319022927
+  },
+  "interpolation": {
+    "label": "analyst interpolation, not official forecast",
+    "formula": "y2036=y2035+(y2040-y2035)/5",
+    "source": "S20 Tables 13-14",
+    "inputs_2035_2040": {
+      "wind_GW": [
+        43,
+        48
+      ],
+      "utility_PV_GW": [
+        41,
+        42
+      ],
+      "rooftop_PV_GW": [
+        62,
+        76
+      ],
+      "all_electricity_renewables_percent": [
+        84,
+        87
+      ],
+      "on_grid_renewables_percent": [
+        88,
+        90
+      ],
+      "NEM_renewables_percent": [
+        89,
+        92
+      ]
+    },
+    "outputs_2036": {
+      "wind_GW": 44,
+      "utility_PV_GW": 41.2,
+      "rooftop_PV_GW": 64.8,
+      "all_electricity_renewables_percent": 84.6,
+      "on_grid_renewables_percent": 88.4,
+      "NEM_renewables_percent": 89.6
+    }
+  },
+  "source_quality_checks": {
+    "S04_numeric_table_total_TWh": 262.4,
+    "S02_published_on_grid_total_TWh": 263,
+    "status": "UNRESOLVED; do not repair by assumption"
+  },
+  "cost": "No paid API, procurement or paid compute initiated; existing Work subscription usage not priced here"
+}
