@@ -1,0 +1,11 @@
+year,solar_energy_MW,wind_energy_MW,boundary,measure,source_id
+2016,5881,4683,Australia,year_end_installed_capacity,S05
+2017,7241,5407,Australia,year_end_installed_capacity,S05
+2018,11128,6409,Australia,year_end_installed_capacity,S05
+2019,15453,7881,Australia,year_end_installed_capacity,S05
+2020,19773,10207,Australia,year_end_installed_capacity,S05
+2021,24397,10555,Australia,year_end_installed_capacity,S05
+2022,28887,11966,Australia,year_end_installed_capacity,S05
+2023,30675,12908,Australia,year_end_installed_capacity,S05
+2024,35998,15563,Australia,year_end_installed_capacity,S05
+2025,41068,16348,Australia,year_end_installed_capacity,S05
